@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "BW-OR-PRISM: 19-Registry Exact Zero-Drift Combinatorial Optimization and Non-Convex Physical Engineering Verification Suite"
+message: "If you use BW-OR-PRISM benchmark results, verification manifests, or preprints, please cite this repository as below."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+    email: "theo@bespokeworks.ai"
+repository-code: "https://github.com/c1theo/BW-OR-PRISM"
+url: "https://bespokeworks.ai"
+license: MIT
+version: "3.0"
+date-released: "2026-12-26"
+keywords:
+  - operations-research
+  - combinatorial-optimization
+  - vehicle-routing
+  - scheduling
+  - steiner-tree
+  - ac-opf
+  - minlp
+  - benchmark
